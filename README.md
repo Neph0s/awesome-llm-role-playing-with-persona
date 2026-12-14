@@ -639,6 +639,9 @@ This repo primarily focuses on **character role-playing**, such as fictional cha
 - **Benchmark: Fiction.liveBench**
    *Fiction.live.* [[benchmark](https://fiction.live/stories/Fiction-liveBench-Mar-14-2025/oQdzQvKHw8JyXbN87/home)]
 
+- **Benchmark: Synthetic Research Index**
+   *Founded and funded by Minds (disclosed).* [[website](https://syntheticresearchindex.org)] Public registry of synthetic research and persona-simulation tools with six source-linked evidence checks, a reviewed research feed and an open benchmark protocol (OSRB-001).
+
 - **Model: Higgs-Llama-3-70B**
    *Boson AI.* [[huggingface](https://huggingface.co/bosonai/Higgs-Llama-3-70B)]
 
