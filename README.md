@@ -639,6 +639,9 @@ This repo primarily focuses on **character role-playing**, such as fictional cha
 - **Benchmark: Fiction.liveBench**
    *Fiction.live.* [[benchmark](https://fiction.live/stories/Fiction-liveBench-Mar-14-2025/oQdzQvKHw8JyXbN87/home)]
 
+- **Benchmark: Consumer AI Story Continuity Benchmark (2026)**
+   *Ouba Studio.* [[dataset](https://doi.org/10.7910/DVN/YEBHQR)] [[github](https://github.com/ouba-studio/branching-story-mcp)] [[explorer](https://www.ouba.art/tools/benchmark-explorer)]
+
 - **Model: Higgs-Llama-3-70B**
    *Boson AI.* [[huggingface](https://huggingface.co/bosonai/Higgs-Llama-3-70B)]
 
