@@ -497,6 +497,9 @@ This repo primarily focuses on **character role-playing**, such as fictional cha
 
 #### 🎭 Personality Traits
 
+- **Persona Dosing: Calibrated Activation Steering for Graded Trait Control**
+   *Zehao Jin, Junran Wang, Ruixuan Deng, Jiahao Chen, Jingyuan Zhang, Yuxuan Zhang, Xinjie Shen.* [[abs](https://arxiv.org/abs/2609.36388)], 2026.09
+
 - **Open Character Training: Shaping the Persona of AI Assistants through Constitutional AI**
    *Sharan Maiya, Henning Bartsch, Nathan Lambert, Evan Hubinger.* [[abs](https://arxiv.org/pdf/2511.01689)], 2025.11
 
